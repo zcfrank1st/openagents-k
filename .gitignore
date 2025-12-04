@@ -1,0 +1,4 @@
+__pycache__/
+rag_storage/
+.env
+*.log

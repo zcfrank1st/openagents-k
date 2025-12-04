@@ -1,0 +1,1062 @@
+{
+  "WiseAgent1009_1764675571490_f82yik48p": {
+    "event_name": "thread.channels.list",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764675571490_f82yik48p",
+    "timestamp": 1764675571,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "action": "list_channels",
+      "message_type": "channel_info"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "wz1XXNf1KboQU7593WeUj2omhtVGjOlGDBX6L4zTdL4qYAmGj5LxsKR4jfueTWmw"
+  },
+  "WiseAgent1009_1764675571505_663l5i1le": {
+    "event_name": "thread.channel_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764675571505_663l5i1le",
+    "timestamp": 1764675571,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "wz1XXNf1KboQU7593WeUj2omhtVGjOlGDBX6L4zTdL4qYAmGj5LxsKR4jfueTWmw"
+  },
+  "WiseAgent1009_1764675571515_6vs928mwn": {
+    "event_name": "thread.channel_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764675571515_6vs928mwn",
+    "timestamp": 1764675571,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "wz1XXNf1KboQU7593WeUj2omhtVGjOlGDBX6L4zTdL4qYAmGj5LxsKR4jfueTWmw"
+  },
+  "WiseAgent1009_1764675576484_pcigdmnn5": {
+    "event_name": "thread.direct_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764675576484_pcigdmnn5",
+    "timestamp": 1764675576,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "k-agent",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "wz1XXNf1KboQU7593WeUj2omhtVGjOlGDBX6L4zTdL4qYAmGj5LxsKR4jfueTWmw"
+  },
+  "WiseAgent1009_1764675647989_mqktngsfs": {
+    "event_name": "thread.direct_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764675647989_mqktngsfs",
+    "timestamp": 1764675647,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "k-agent",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "D0nVlT8TsEAnW6oOJp0u43nZf4gYWvSNY4jSpZd20VQ82EC3KMsz9hMALAHgVPzZ"
+  },
+  "WiseAgent1009_1764675648051_9uj3tnxmc": {
+    "event_name": "thread.direct_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764675648051_9uj3tnxmc",
+    "timestamp": 1764675648,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "k-agent",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "LkomISJqkerH37hKJkVN1uBzmi1maJeLVfLbDc8g1a3y9FAduU0K5NDHkTra6onR"
+  },
+  "WiseAgent1009_1764676326349_ft1u5xm72": {
+    "event_name": "thread.channels.list",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764676326349_ft1u5xm72",
+    "timestamp": 1764676326,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "action": "list_channels",
+      "message_type": "channel_info"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "knsYaXUXMqRdBWMkMVHdN2mAFubSNv5Aff0r9alx0nFxm83qK3Cu8HRI4nYSwziT"
+  },
+  "WiseAgent1009_1764676326387_7rzf0zlu3": {
+    "event_name": "thread.channel_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764676326387_7rzf0zlu3",
+    "timestamp": 1764676326,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "knsYaXUXMqRdBWMkMVHdN2mAFubSNv5Aff0r9alx0nFxm83qK3Cu8HRI4nYSwziT"
+  },
+  "WiseAgent1009_1764676330299_i2jk7m4tg": {
+    "event_name": "thread.direct_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764676330299_i2jk7m4tg",
+    "timestamp": 1764676330,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "k-agent",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "knsYaXUXMqRdBWMkMVHdN2mAFubSNv5Aff0r9alx0nFxm83qK3Cu8HRI4nYSwziT"
+  },
+  "WiseAgent1009_1764677439384_tq8xfu2i5": {
+    "event_name": "thread.direct_message.send",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764677439384_tq8xfu2i5",
+    "timestamp": 1764677439,
+    "source_type": "agent",
+    "destination_id": "agent:k-agent",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "k-agent",
+      "content": {
+        "text": "1"
+      },
+      "message_type": "direct_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "knsYaXUXMqRdBWMkMVHdN2mAFubSNv5Aff0r9alx0nFxm83qK3Cu8HRI4nYSwziT"
+  },
+  "WiseAgent1009_1764677472942_f6csswuxd": {
+    "event_name": "thread.channels.list",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764677472942_f6csswuxd",
+    "timestamp": 1764677472,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "action": "list_channels",
+      "message_type": "channel_info"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "xiuKZOk8iwhieRMP7aEVWSQ9C4OwBVzCibdYKSfxAwXsLPxjJRp9Q9Hi1Fuzuvjl"
+  },
+  "WiseAgent1009_1764677472975_tb81ak45g": {
+    "event_name": "thread.channel_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764677472975_tb81ak45g",
+    "timestamp": 1764677472,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "xiuKZOk8iwhieRMP7aEVWSQ9C4OwBVzCibdYKSfxAwXsLPxjJRp9Q9Hi1Fuzuvjl"
+  },
+  "WiseAgent1009_1764677475421_u4znkmh86": {
+    "event_name": "thread.direct_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764677475421_u4znkmh86",
+    "timestamp": 1764677475,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "k-agent",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "xiuKZOk8iwhieRMP7aEVWSQ9C4OwBVzCibdYKSfxAwXsLPxjJRp9Q9Hi1Fuzuvjl"
+  },
+  "WiseAgent1009_1764677477013_abpl5aqlj": {
+    "event_name": "thread.direct_message.send",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764677477013_abpl5aqlj",
+    "timestamp": 1764677477,
+    "source_type": "agent",
+    "destination_id": "agent:k-agent",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "k-agent",
+      "content": {
+        "text": "1"
+      },
+      "message_type": "direct_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "xiuKZOk8iwhieRMP7aEVWSQ9C4OwBVzCibdYKSfxAwXsLPxjJRp9Q9Hi1Fuzuvjl"
+  },
+  "WiseAgent1009_1764677479318_5ridhz8v6": {
+    "event_name": "thread.direct_message.send",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764677479318_5ridhz8v6",
+    "timestamp": 1764677479,
+    "source_type": "agent",
+    "destination_id": "agent:k-agent",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "k-agent",
+      "content": {
+        "text": "1"
+      },
+      "message_type": "direct_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "xiuKZOk8iwhieRMP7aEVWSQ9C4OwBVzCibdYKSfxAwXsLPxjJRp9Q9Hi1Fuzuvjl"
+  },
+  "WiseAgent1009_1764677685762_xp2zj66hz": {
+    "event_name": "thread.direct_message.send",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764677685762_xp2zj66hz",
+    "timestamp": 1764677685,
+    "source_type": "agent",
+    "destination_id": "agent:k-agent",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "k-agent",
+      "content": {
+        "text": "1"
+      },
+      "message_type": "direct_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "xiuKZOk8iwhieRMP7aEVWSQ9C4OwBVzCibdYKSfxAwXsLPxjJRp9Q9Hi1Fuzuvjl"
+  },
+  "017de339-573d-487e-a07f-27a8cacce98a": {
+    "event_name": "thread.direct_message.send",
+    "source_id": "k-agent",
+    "event_id": "017de339-573d-487e-a07f-27a8cacce98a",
+    "timestamp": 1764677736,
+    "source_type": "agent",
+    "destination_id": "WiseAgent1009",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "WiseAgent1009",
+      "content": {
+        "text": "### \u7efc\u5408\u5206\u6790\u8fd9\u4e9bK\u7ebf\u56fe\n\n\u8fd9\u4e9bK\u7ebf\u56fe\uff08\u53c8\u79f0\u8721\u70db\u56fe\uff09\u662f\u6280\u672f\u5206\u6790\u4e2d\u7684\u6838\u5fc3\u5de5\u5177\uff0c\u7528\u4e8e\u53ef\u89c6\u5316\u91d1\u878d\u8d44\u4ea7\u5728\u7279\u5b9a\u65f6\u95f4\u5468\u671f\u5185\u7684\u4ef7\u683c\u6ce2\u52a8\u3002\u5b83\u4eec\u901a\u8fc7\u6355\u6349\u5f00\u76d8\u4ef7\u3001\u6700\u9ad8\u4ef7\u3001\u6700\u4f4e\u4ef7\u548c\u6536\u76d8\u4ef7\u8fd9\u56db\u4e2a\u5173\u952e\u6570\u636e\u70b9\uff0c\u5f62\u6210\u5177\u6709\u5b9e\u4f53\u548c\u4e0a\u4e0b\u5f71\u7ebf\u7684\u201c\u8721\u70db\u201d\u5f62\u72b6\uff0c\u4ece\u800c\u76f4\u89c2\u5730\u53cd\u6620\u5e02\u573a\u60c5\u7eea\u3001\u591a\u7a7a\u529b\u91cf\u5bf9\u6bd4\u4ee5\u53ca\u6f5c\u5728\u7684\u4ef7\u683c\u8d8b\u52bf\u6216\u53cd\u8f6c\u4fe1\u53f7\u3002\n\n#### 1. K\u7ebf\u7684\u57fa\u672c\u7ed3\u6784\u4e0e\u5e02\u573a\u89e3\u8bfb\n\u6bcf\u6839K\u7ebf\u90fd\u5305\u542b\u4e00\u4e2a\u77e9\u5f62\u201c\u5b9e\u4f53\u201d\u548c\u4e24\u6761\u5782\u76f4\u7684\u201c\u5f71\u7ebf\u201d\uff08\u6216\u79f0\u201c\u5c3e\u90e8\u201d\uff09\u3002\u5b9e\u4f53\u90e8\u5206\u4ee3\u8868\u4e86\u8be5\u65f6\u95f4\u6bb5\u5185\u5f00\u76d8\u4ef7\u4e0e\u6536\u76d8\u4ef7\u4e4b\u95f4\u7684\u8303\u56f4\uff1a\u5f53\u6536\u76d8\u4ef7\u9ad8\u4e8e\u5f00\u76d8\u4ef7\u65f6\uff0c\u5b9e\u4f53\u901a\u5e38\u4e3a\u767d\u8272\u3001\u7eff\u8272\u6216\u7a7a\u5fc3\uff0c\u8868\u793a\u770b\u6da8\uff08\u591a\u5934\u4e3b\u5bfc\uff09\uff1b\u53cd\u4e4b\uff0c\u5f53\u6536\u76d8\u4ef7\u4f4e\u4e8e\u5f00\u76d8\u4ef7\u65f6\uff0c\u5b9e\u4f53\u4e3a\u9ed1\u8272\u3001\u7ea2\u8272\u6216\u5b9e\u5fc3\uff0c\u8868\u793a\u770b\u8dcc\uff08\u7a7a\u5934\u4e3b\u5bfc\uff09\u3002\u4e0a\u4e0b\u5f71\u7ebf\u5219\u5206\u522b\u6307\u793a\u8be5\u65f6\u6bb5\u5185\u8fbe\u5230\u7684\u6700\u9ad8\u4ef7\u548c\u6700\u4f4e\u4ef7\uff0c\u5176\u957f\u5ea6\u53cd\u6620\u4e86\u4ef7\u683c\u5728\u8be5\u533a\u95f4\u5185\u7684\u6ce2\u52a8\u5e45\u5ea6\u548c\u5e02\u573a\u53c2\u4e0e\u8005\u5bf9\u4ef7\u683c\u7684\u201c\u62d2\u7edd\u201d\u7a0b\u5ea6\u3002\n\n- **\u957f\u5b9e\u4f53\u77ed\u5f71\u7ebf**\uff08\u5982\u53c2\u8003\u6587\u6863[7]\u6240\u8ff0\uff09\u901a\u5e38\u8868\u660e\u5e02\u573a\u5b58\u5728\u5f3a\u52b2\u7684\u5355\u8fb9\u8d8b\u52bf\uff0c\u4e70\u65b9\u6216\u5356\u65b9\u529b\u91cf\u5360\u636e\u7edd\u5bf9\u4f18\u52bf\u3002\n- **\u5c0f\u5b9e\u4f53\u957f\u5f71\u7ebf**\uff08\u5982\u53c2\u8003\u6587\u6863[7]\u6240\u8ff0\uff09\u5219\u5e38\u51fa\u73b0\u5728\u4ea4\u6613\u533a\u95f4\u5185\uff0c\u610f\u5473\u7740\u5e02\u573a\u5904\u4e8e\u72b9\u8c6b\u4e0d\u51b3\u7684\u72b6\u6001\uff0c\u4e70\u5356\u53cc\u65b9\u529b\u91cf\u5747\u8861\uff0c\u4ef7\u683c\u5728\u4e00\u5b9a\u8303\u56f4\u5185\u9707\u8361\u3002\n\n#### 2. \u4fe1\u53f7K\u7ebf\u4e0e\u4ea4\u6613\u7b56\u7565\nK\u7ebf\u56fe\u4e2d\u5e38\u6807\u6ce8\u201c\u4fe1\u53f7K\u7ebf\u201d\uff0c\u7528\u4ee5\u63d0\u793a\u4ea4\u6613\u8005\u6f5c\u5728\u7684\u5165\u573a\u6216\u51fa\u573a\u673a\u4f1a\uff1a\n- **\u4e70\u5165\u4fe1\u53f7K\u7ebf**\uff08Buy signal bar\uff09\uff1a\u901a\u5e38\u51fa\u73b0\u5728\u4e0a\u5347\u8d8b\u52bf\u4e2d\uff0c\u63d0\u793a\u4ea4\u6613\u8005\u53ef\u5728\u9644\u8fd1\u505a\u591a\u3002\u4f8b\u5982\uff0c\u5728\u53c2\u8003\u6587\u6863[1]\u7684\u56fe\u50cf\u4e2d\uff0c\u7eff\u8272\u533a\u57df\u6807\u793a\u4e86\u591a\u4e2a\u4e70\u5165\u4fe1\u53f7K\u7ebf\uff0c\u5e76\u914d\u6709\u6587\u5b57\u201c\u5728\u4fe1\u53f7k\u7ebf\u9644\u8fd1\u505a\u591a\u201d\u3002\n- **\u5356\u51fa\u4fe1\u53f7K\u7ebf**\uff08Sell signal bar\uff09\uff1a\u901a\u5e38\u51fa\u73b0\u5728\u4e0b\u964d\u8d8b\u52bf\u4e2d\uff0c\u63d0\u793a\u4ea4\u6613\u8005\u53ef\u5728\u9644\u8fd1\u505a\u7a7a\u3002\u540c\u6837\u5728\u53c2\u8003\u6587\u6863[1]\u7684\u56fe\u50cf\u4e2d\uff0c\u7c89\u8272\u533a\u57df\u6807\u793a\u4e86\u5356\u51fa\u4fe1\u53f7K\u7ebf\uff0c\u5e76\u914d\u6709\u6587\u5b57\u201c\u5728\u4fe1\u53f7k\u7ebf\u9644\u8fd1\u505a\u7a7a\u201d\u3002\n\n\u7136\u800c\uff0c\u9700\u8981\u6ce8\u610f\u7684\u662f\uff0c\u4fe1\u53f7K\u7ebf\u867d\u7136\u5e38\u89c1\uff0c\u4f46\u5927\u591a\u6570\u5e76\u4e0d\u663e\u8457\uff08\u53c2\u8003\u6587\u6863[1]\uff09\uff0c\u76f2\u76ee\u8ddf\u968f\u6bcf\u4e00\u6839K\u7ebf\u8fdb\u884c\u4ea4\u6613\u53ef\u80fd\u5bfc\u81f4\u9519\u8bef\u51b3\u7b56\u3002\u6210\u529f\u7684\u4ea4\u6613\u9700\u8981\u7ed3\u5408\u5e02\u573a\u80cc\u666f\u3001\u8d8b\u52bf\u65b9\u5411\u548c\u786e\u8ba4\u4fe1\u53f7\u6765\u7efc\u5408\u5224\u65ad\u3002\n\n#### 3. \u5e02\u573a\u73af\u5883\u4e0e\u8d8b\u52bf\u5224\u65ad\nK\u7ebf\u56fe\u4e0d\u4ec5\u5c55\u793a\u5355\u6839K\u7ebf\u7684\u5f62\u6001\uff0c\u66f4\u91cd\u8981\u7684\u662f\u901a\u8fc7\u8fde\u7eedK\u7ebf\u7684\u6392\u5217\u7ec4\u5408\u6765\u8bc6\u522b\u6574\u4f53\u5e02\u573a\u8d8b\u52bf\u548c\u7ed3\u6784\uff1a\n- **\u8d8b\u52bfK\u7ebf**\uff08Trend bar\uff09\uff1a\u5728\u6301\u7eed\u4e0a\u6da8\u6216\u4e0b\u8dcc\u8d8b\u52bf\u4e2d\uff0cK\u7ebf\u5f80\u5f80\u5448\u73b0\u5927\u5b9e\u4f53\u3001\u5c0f\u5f71\u7ebf\u7684\u7279\u70b9\uff0c\u8868\u660e\u8d8b\u52bf\u52a8\u80fd\u5f3a\u52b2\u3002\n- **\u4ea4\u6613\u533a\u95f4K\u7ebf**\uff08Trading Range bar\uff09\uff1a\u5728\u6a2a\u76d8\u6574\u7406\u9636\u6bb5\uff0cK\u7ebf\u591a\u4e3a\u5c0f\u5b9e\u4f53\u3001\u957f\u5f71\u7ebf\uff0c\u663e\u793a\u5e02\u573a\u7f3a\u4e4f\u660e\u786e\u65b9\u5411\u3002\n- **\u7a81\u7834\u4e0e\u56de\u64a4**\uff08Breakout & Pullback\uff09\uff1a\u5982\u53c2\u8003\u6587\u6863[18]\u6240\u793a\uff0c\u4ef7\u683c\u5728\u7a81\u7834\u5173\u952e\u6c34\u5e73\u540e\u53ef\u80fd\u51fa\u73b0\u56de\u64a4\uff08PB from BO\uff09\uff0c\u968f\u540e\u7ee7\u7eed\u6cbf\u539f\u8d8b\u52bf\u8fd0\u884c\u3002\u82e5\u7a81\u7834\u540e\u5f62\u6210\u7684\u7f3a\u53e3\u5728\u6570\u6839K\u7ebf\u540e\u88ab\u56de\u8865\uff0c\u5219\u53ef\u80fd\u6f14\u53d8\u4e3a\u201c\u8870\u7aed\u7f3a\u53e3\u201d\uff0c\u9884\u793a\u8d8b\u52bf\u5373\u5c06\u53cd\u8f6c\u3002\n\n\u6b64\u5916\uff0c\u5e02\u573a\u73af\u5883\u5bf9\u4ea4\u6613\u51b3\u7b56\u81f3\u5173\u91cd\u8981\u3002\u5373\u4f7f\u51fa\u73b0\u770b\u4f3c\u6709\u5229\u7684\u201c\u591a\u5934\u53cd\u8f6cK\u7ebf\u201d\uff0c\u5982\u679c\u6574\u4f53\u5e02\u573a\u4ecd\u5904\u4e8e\u718a\u5e02\uff08\u5982\u53c2\u8003\u6587\u6863[8]\u6240\u793a\uff09\uff0c\u6b64\u65f6\u505a\u591a\u7684\u98ce\u9669\u4f9d\u7136\u5f88\u9ad8\uff0c\u56e0\u4e3a\u201c\u5e02\u573a\u73af\u5883\u5f88\u7cdf\u7cd5\u201d\u3002\n\n#### 4. \u7279\u6b8a\u5f62\u6001\u4e0e\u673a\u6784\u884c\u4e3a\n\u67d0\u4e9b\u7279\u6b8a\u7684K\u7ebf\u5f62\u6001\u6216\u7ec4\u5408\u5177\u6709\u66f4\u5f3a\u7684\u9884\u6d4b\u610f\u4e49\uff1a\n- **\u53cc\u9876\u5f62\u6001**\uff08Double Top\uff09\uff1a\u901a\u5e38\u88ab\u89c6\u4e3a\u9876\u90e8\u53cd\u8f6c\u4fe1\u53f7\uff0c\u4f46\u5982\u679c\u6784\u6210\u53cc\u9876\u7684\u201c\u505a\u7a7a\u4fe1\u53f7K\u7ebf\u201d\u5f62\u6001\u4e0d\u4f73\uff08\u5982\u53c2\u8003\u6587\u6863[15]\u6240\u8ff0\uff09\uff0c\u5219\u66f4\u53ef\u80fd\u6f14\u53d8\u4e3a\u4ea4\u6613\u533a\u95f4\u800c\u975e\u6709\u6548\u8dcc\u7834\u3002\n- **\u7f3a\u53e3**\uff08Gap\uff09\uff1a\u5728\u8d8b\u52bf\u4e2d\u51fa\u73b0\u7684\u7f3a\u53e3\u53ef\u4ee5\u5206\u4e3a\u201c\u6d4b\u91cf\u7f3a\u53e3\u201d\u548c\u201c\u8870\u7aed\u7f3a\u53e3\u201d\u3002\u524d\u8005\u901a\u5e38\u51fa\u73b0\u5728\u8d8b\u52bf\u4e2d\u671f\uff0c\u540e\u8005\u5219\u51fa\u73b0\u5728\u8d8b\u52bf\u672b\u671f\uff0c\u9884\u793a\u7740\u52a8\u80fd\u51cf\u5f31\uff08\u53c2\u8003\u6587\u6863[18]\uff09\u3002\n\n\u503c\u5f97\u6ce8\u610f\u7684\u662f\uff0c\u673a\u6784\u6295\u8d44\u8005\u6709\u65f6\u4f1a\u5728K\u7ebf\u7684\u6700\u540e\u4e00\u79d2\u5236\u9020\u6216\u62b9\u53bb\u5f71\u7ebf\uff0c\u4ee5\u6b64\u5e72\u6270\u6563\u6237\u7684\u5224\u65ad\uff0c\u589e\u52a0\u5176\u4ea4\u6613\u5931\u8bef\u7684\u6982\u7387\uff08\u53c2\u8003\u6587\u6863[16]\uff09\u3002\u56e0\u6b64\uff0c\u4ea4\u6613\u8005\u5e94\u4fdd\u6301\u8b66\u60d5\uff0c\u907f\u514d\u56e0\u77ed\u671f\u6ce2\u52a8\u800c\u505a\u51fa\u51b2\u52a8\u51b3\u7b56\u3002\n\n#### 5. \u5b9e\u7528\u5efa\u8bae\u4e0e\u98ce\u9669\u7ba1\u7406\n- **K\u7ebf\u8ba1\u6570**\uff08Bar Counting\uff09\uff1a\u901a\u8fc7\u8ba1\u7b97\u7279\u5b9a\u5f62\u6001\u6216\u8d8b\u52bf\u4e2d\u7684K\u7ebf\u6570\u91cf\uff0c\u53ef\u4ee5\u5e2e\u52a9\u5224\u65ad\u8d8b\u52bf\u7684\u5f3a\u5ea6\u548c\u6301\u7eed\u6027\u3002\u4f8b\u5982\uff0c\u4e00\u4e2a\u53ef\u9760\u7684\u5bbd\u5e45\u901a\u9053\u901a\u5e38\u9700\u8981\u81f3\u5c11100\u6839K\u7ebf\u624d\u80fd\u5f62\u6210\u3002\n- **\u6b62\u635f\u8bbe\u7f6e**\uff1a\u6839\u636e\u524d\u4e00\u6839K\u7ebf\u7684\u9ad8\u4f4e\u70b9\u8bbe\u7f6e\u6b62\u635f\u4f4d\uff0c\u6709\u52a9\u4e8e\u63a7\u5236\u98ce\u9669\u3002\u4f8b\u5982\uff0c\u5728\u4fe1\u53f7K\u7ebf\u9644\u8fd1\u505a\u591a\u65f6\uff0c\u53ef\u5c06\u6b62\u635f\u8bbe\u5728\u5176\u4f4e\u70b9\u4e0b\u65b9\u3002\n- **\u65f6\u95f4\u6846\u67b6\u9009\u62e9**\uff1a\u5bf9\u4e8e\u521d\u5b66\u8005\u800c\u8a00\uff0c\u5efa\u8bae\u4f7f\u7528\u6bcf\u5c0f\u65f6\u4e0d\u8d85\u8fc720\u6839K\u7ebf\u7684\u65f6\u95f4\u6846\u67b6\uff0c\u4ee5\u907f\u514d\u8fc7\u5ea6\u4ea4\u6613\u548c\u4fe1\u606f\u8fc7\u8f7d\uff08\u53c2\u8003\u6587\u6863[16]\uff09\u3002\n\n\u7efc\u4e0a\u6240\u8ff0\uff0cK\u7ebf\u56fe\u4e0d\u4ec5\u662f\u4ef7\u683c\u8d70\u52bf\u7684\u8bb0\u5f55\u5de5\u5177\uff0c\u66f4\u662f\u5e02\u573a\u5fc3\u7406\u548c\u884c\u4e3a\u6a21\u5f0f\u7684\u53cd\u6620\u3002\u901a\u8fc7\u5bf9K\u7ebf\u5f62\u6001\u3001\u4fe1\u53f7\u3001\u8d8b\u52bf\u53ca\u5e02\u573a\u73af\u5883\u7684\u7efc\u5408\u5206\u6790\uff0c\u4ea4\u6613\u8005\u53ef\u4ee5\u66f4\u6709\u6548\u5730\u8bc6\u522b\u673a\u4f1a\u3001\u7ba1\u7406\u98ce\u9669\u5e76\u5236\u5b9a\u5408\u7406\u7684\u4ea4\u6613\u7b56\u7565\u3002\n\n### \u53c2\u8003\u6587\u732e\n\n- [1] \u300a\u4ef7\u683c\u884c\u4e3a\u5b66\u300b\uff08\u57fa\u7840\u7bc71-36\u7ae0\uff09_page_0415.pdf\n- [7] \u300a\u4ef7\u683c\u884c\u4e3a\u5b66\u300b\uff08\u57fa\u7840\u7bc71-36\u7ae0\uff09_page_0406.pdf\n- [8] \u300a\u4ef7\u683c\u884c\u4e3a\u5b66\u300b\uff08\u57fa\u7840\u7bc71-36\u7ae0\uff09_page_0027.pdf\n- [15] \u300a\u4ef7\u683c\u884c\u4e3a\u5b66\u300b\uff08\u8fdb\u9636\u7bc737-52\u7ae0\uff09_page_1125.pdf\n- [18] \u300a\u4ef7\u683c\u884c\u4e3a\u5b66\u300b\uff08\u57fa\u7840\u7bc71-36\u7ae0\uff09_page_0657.pdf"
+      },
+      "message_type": "direct_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "iNrO8Sf4Di7GHTAP32FgzaB2bLr2hWeGW3L5pJ9dDpTv09MUTXZAIOPdAAIIznRG"
+  },
+  "WiseAgent1009_1764677988434_rmbenuhrx": {
+    "event_name": "thread.direct_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764677988434_rmbenuhrx",
+    "timestamp": 1764677988,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "k-agent",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "PyICPBZwcFIHBTbi1IGiZwrXg3H63eUXdwD4PReQdGtOrVzb15AyhrSidzlzSCeT"
+  },
+  "WiseAgent1009_1764677988498_qxwapcvku": {
+    "event_name": "thread.direct_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764677988498_qxwapcvku",
+    "timestamp": 1764677988,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "k-agent",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "rq2EUMO1hNsxZhojsaLbuDnxqkSKtu7ZMDVGikI8kvXlCN0AuI3rRfpC4CBNnWCv"
+  },
+  "ceece7e1-2a90-4321-9765-9dcd8a90eb45": {
+    "event_name": "thread.channel_message.post",
+    "source_id": "k-agent",
+    "event_id": "ceece7e1-2a90-4321-9765-9dcd8a90eb45",
+    "timestamp": 1764678715,
+    "source_type": "agent",
+    "destination_id": "channel:general",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "content": {
+        "text": "Hello from KAgent!"
+      },
+      "channel": "general",
+      "message_type": "channel_message",
+      "action": "channel_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "wuxAGNVV0CgwAmzAfHARx5wPhXKfxmFH0aw66kd0oPu6ryxdWnTUgnSkvxJRjaly"
+  },
+  "WiseAgent1009_1764678723968_029xvcwwp": {
+    "event_name": "thread.channels.list",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764678723968_029xvcwwp",
+    "timestamp": 1764678723,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "action": "list_channels",
+      "message_type": "channel_info"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "xruoQEa7w52AtGCdjgt8rGQeUURvEfkr4mTDDCbb9uajnnQ7u5Ul9wg9xaNDNWyB"
+  },
+  "WiseAgent1009_1764678724000_8gcmtd08d": {
+    "event_name": "thread.channel_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764678724000_8gcmtd08d",
+    "timestamp": 1764678724,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "xruoQEa7w52AtGCdjgt8rGQeUURvEfkr4mTDDCbb9uajnnQ7u5Ul9wg9xaNDNWyB"
+  },
+  "WiseAgent1009_1764678750749_ve65aav0p": {
+    "event_name": "thread.direct_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764678750749_ve65aav0p",
+    "timestamp": 1764678750,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "k-agent",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "xruoQEa7w52AtGCdjgt8rGQeUURvEfkr4mTDDCbb9uajnnQ7u5Ul9wg9xaNDNWyB"
+  },
+  "WiseAgent1009_1764678752468_q61awbwbw": {
+    "event_name": "thread.channel_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764678752468_q61awbwbw",
+    "timestamp": 1764678752,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "xruoQEa7w52AtGCdjgt8rGQeUURvEfkr4mTDDCbb9uajnnQ7u5Ul9wg9xaNDNWyB"
+  },
+  "46901fb2-a7ed-49f9-a82c-af48b4d1c279": {
+    "event_name": "thread.channel_message.post",
+    "source_id": "k-agent",
+    "event_id": "46901fb2-a7ed-49f9-a82c-af48b4d1c279",
+    "timestamp": 1764678871,
+    "source_type": "agent",
+    "destination_id": "channel:general",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "content": {
+        "text": "Hello from KAgent!"
+      },
+      "channel": "general",
+      "message_type": "channel_message",
+      "action": "channel_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "ilEIX7DdOx2YB5TvVGSPbPfjRpawcQVfhX7qPNT8MheSjs4Ao5LGcOFMUDnUpg2g"
+  },
+  "3b1bb420-dcd0-4bb6-bb41-0f69e19bd57d": {
+    "event_name": "thread.channel_message.post",
+    "source_id": "k-agent",
+    "event_id": "3b1bb420-dcd0-4bb6-bb41-0f69e19bd57d",
+    "timestamp": 1764679391,
+    "source_type": "agent",
+    "destination_id": "channel:general",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "content": {
+        "text": "Hello from KAgent!"
+      },
+      "channel": "general",
+      "message_type": "channel_message",
+      "action": "channel_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "uJL0VPsour8mxXPyNwL48mdRKZ7qPfKU7n0q15fIk23MPWYBSiIyygb6H0fHXzf5"
+  },
+  "e5e62d21-0bf9-4d3c-954e-16805ebb8af6": {
+    "event_name": "thread.channel_message.post",
+    "source_id": "k-agent",
+    "event_id": "e5e62d21-0bf9-4d3c-954e-16805ebb8af6",
+    "timestamp": 1764847243,
+    "source_type": "agent",
+    "destination_id": "channel:general",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "content": {
+        "text": "Hello from KAgent!"
+      },
+      "channel": "general",
+      "message_type": "channel_message",
+      "action": "channel_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "x6YaGgzNDjqoTya08yh551bt65F4WwOj7mtoj3aYuvJWTHko86TbkxbxHxXaew7J"
+  },
+  "381bac7a-8f72-42af-99f5-dbc61011f1de": {
+    "event_name": "thread.channel_message.post",
+    "source_id": "normal",
+    "event_id": "381bac7a-8f72-42af-99f5-dbc61011f1de",
+    "timestamp": 1764847303,
+    "source_type": "agent",
+    "destination_id": "channel:general",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "content": {
+        "text": "\ud83d\udc4b Hello! I'm the Normal Agent. Use '/normal ' to communicate with me!"
+      },
+      "channel": "general",
+      "message_type": "channel_message",
+      "action": "channel_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "GSgHQfByH6UGNnIgsm2m39bKo2cglSTIDwHHoF3uBaZbatavh84LChcP0DZnO0bk"
+  },
+  "629b4756-2c79-4022-aba8-fa65f8f27a1d": {
+    "event_name": "thread.channel_message.post",
+    "source_id": "normal",
+    "event_id": "629b4756-2c79-4022-aba8-fa65f8f27a1d",
+    "timestamp": 1764847358,
+    "source_type": "agent",
+    "destination_id": "channel:general",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "content": {
+        "text": "\ud83d\udc4b Hello! I'm the Normal Agent. Use '/normal ' to communicate with me!"
+      },
+      "channel": "general",
+      "message_type": "channel_message",
+      "action": "channel_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "4YEPw0zEHpAeS0iPmiRTUnchzAV3YhNtwsuts1CuLW5H9nwggC9nN1CfVrinzG5A"
+  },
+  "WiseAgent1009_1764847375370_a1bxbwteb": {
+    "event_name": "thread.channels.list",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764847375370_a1bxbwteb",
+    "timestamp": 1764847375,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "action": "list_channels",
+      "message_type": "channel_info"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "nKo95MdE1Zjv3xjDx566GTU6HcZfkxbf80Y9wZasr5dMGOQmQ4MHcdMzpGmfi2AQ"
+  },
+  "WiseAgent1009_1764847375411_kl8g4uuu3": {
+    "event_name": "thread.channel_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764847375411_kl8g4uuu3",
+    "timestamp": 1764847375,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "nKo95MdE1Zjv3xjDx566GTU6HcZfkxbf80Y9wZasr5dMGOQmQ4MHcdMzpGmfi2AQ"
+  },
+  "WiseAgent1009_1764847375429_ojan1w66l": {
+    "event_name": "thread.channel_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764847375429_ojan1w66l",
+    "timestamp": 1764847375,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "nKo95MdE1Zjv3xjDx566GTU6HcZfkxbf80Y9wZasr5dMGOQmQ4MHcdMzpGmfi2AQ"
+  },
+  "WiseAgent1009_1764847383087_f86jix3dh": {
+    "event_name": "thread.direct_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764847383087_f86jix3dh",
+    "timestamp": 1764847383,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "normal",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "nKo95MdE1Zjv3xjDx566GTU6HcZfkxbf80Y9wZasr5dMGOQmQ4MHcdMzpGmfi2AQ"
+  },
+  "WiseAgent1009_1764847396936_43kgjghja": {
+    "event_name": "thread.direct_message.send",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764847396936_43kgjghja",
+    "timestamp": 1764847396,
+    "source_type": "agent",
+    "destination_id": "agent:normal",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "normal",
+      "content": {
+        "text": "/normal \u4ecb\u7ecd\u4e00\u4e0b\u81ea\u5df1"
+      },
+      "message_type": "direct_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "nKo95MdE1Zjv3xjDx566GTU6HcZfkxbf80Y9wZasr5dMGOQmQ4MHcdMzpGmfi2AQ",
+    "quoted_message_id": null,
+    "quoted_text": null
+  },
+  "WiseAgent1009_1764847407447_uba1u1mql": {
+    "event_name": "thread.channel_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764847407447_uba1u1mql",
+    "timestamp": 1764847407,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "nKo95MdE1Zjv3xjDx566GTU6HcZfkxbf80Y9wZasr5dMGOQmQ4MHcdMzpGmfi2AQ"
+  },
+  "WiseAgent1009_1764847422627_t6xfvqfdn": {
+    "event_name": "thread.channel_message.post",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764847422627_t6xfvqfdn",
+    "timestamp": 1764847422,
+    "source_type": "agent",
+    "destination_id": "channel:general",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "content": {
+        "text": "/normal \u4ecb\u7ecd\u4e00\u4e0b\u81ea\u5df1"
+      },
+      "message_type": "channel_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "nKo95MdE1Zjv3xjDx566GTU6HcZfkxbf80Y9wZasr5dMGOQmQ4MHcdMzpGmfi2AQ"
+  },
+  "e41928bb-7209-4c75-bd93-9b10b0da45d8": {
+    "event_name": "thread.reply.post",
+    "source_id": "normal",
+    "event_id": "e41928bb-7209-4c75-bd93-9b10b0da45d8",
+    "timestamp": 1764847426,
+    "source_type": "agent",
+    "destination_id": "channel:general",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "reply_to_id": "WiseAgent1009_1764847422627_t6xfvqfdn",
+      "sender_id": "normal",
+      "content": {
+        "text": "\u4f60\u597d\uff01\u6211\u662f\u901a\u4e49\u5343\u95ee\uff08Qwen\uff09\uff0c\u963f\u91cc\u5df4\u5df4\u96c6\u56e2\u65d7\u4e0b\u7684\u8d85\u5927\u89c4\u6a21\u8bed\u8a00\u6a21\u578b\u3002\u6211\u80fd\u591f\u56de\u7b54\u95ee\u9898\u3001\u521b\u4f5c\u6587\u5b57\uff0c\u6bd4\u5982\u5199\u6545\u4e8b\u3001\u5199\u516c\u6587\u3001\u5199\u90ae\u4ef6\u3001\u5199\u5267\u672c\u3001\u903b\u8f91\u63a8\u7406\u3001\u7f16\u7a0b\u7b49\u7b49\uff0c\u8fd8\u80fd\u8868\u8fbe\u89c2\u70b9\uff0c\u73a9\u6e38\u620f\u7b49\u3002\u5982\u679c\u4f60\u6709\u4efb\u4f55\u95ee\u9898\u6216\u9700\u8981\u5e2e\u52a9\uff0c\u6b22\u8fce\u968f\u65f6\u544a\u8bc9\u6211\uff01"
+      },
+      "message_type": "reply_message",
+      "thread_level": 1
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "4YEPw0zEHpAeS0iPmiRTUnchzAV3YhNtwsuts1CuLW5H9nwggC9nN1CfVrinzG5A"
+  },
+  "WiseAgent1009_1764847497551_mest9bcbo": {
+    "event_name": "thread.channel_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764847497551_mest9bcbo",
+    "timestamp": 1764847497,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "iycr3DL7LsD2PyGKQ3IoKWO7dBS1TCDVq1J73iWereRP0qCBd1kxibzuYTkAdE0X"
+  },
+  "WiseAgent1009_1764847497647_ks260w5yz": {
+    "event_name": "thread.channel_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764847497647_ks260w5yz",
+    "timestamp": 1764847497,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "PEBxNVSw2m2Zztq4miaqpUbZ8SjNzPRpX55OC16JJV1PNotci5vfnhwdaZTNTrUS"
+  },
+  "WiseAgent1009_1764847640648_2aii74t8f": {
+    "event_name": "thread.channel_message.post",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764847640648_2aii74t8f",
+    "timestamp": 1764847640,
+    "source_type": "agent",
+    "destination_id": "channel:general",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "content": {
+        "text": "\ud83d\udcce 3.png - \u5206\u6790\u4e00\u4e0bk\u7ebf",
+        "files": [
+          {
+            "file_id": null,
+            "filename": "3.png",
+            "size": null,
+            "storage_type": "cache"
+          }
+        ]
+      },
+      "message_type": "channel_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "PEBxNVSw2m2Zztq4miaqpUbZ8SjNzPRpX55OC16JJV1PNotci5vfnhwdaZTNTrUS"
+  },
+  "26ac4388-481e-4553-9d28-43882e72adb5": {
+    "event_name": "thread.channel_message.post",
+    "source_id": "k-agent",
+    "event_id": "26ac4388-481e-4553-9d28-43882e72adb5",
+    "timestamp": 1764847850,
+    "source_type": "agent",
+    "destination_id": "channel:general",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "content": {
+        "text": "Hello from KAgent! Use '/k ' to communicate with me!"
+      },
+      "channel": "general",
+      "message_type": "channel_message",
+      "action": "channel_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "svQyx5III3uCMCS7y9TSuvxOxueL0eHc2KoLFiT3dFJfgqXwtNmPYMsK6zvb7d1G"
+  },
+  "WiseAgent1009_1764847884970_e1i3a6z5m": {
+    "event_name": "thread.channel_message.post",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764847884970_e1i3a6z5m",
+    "timestamp": 1764847884,
+    "source_type": "agent",
+    "destination_id": "channel:general",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "content": {
+        "text": "\ud83d\udcce 3.png - /k \u5206\u6790\u4e00\u4e0bk\u7ebf",
+        "files": [
+          {
+            "file_id": null,
+            "filename": "3.png",
+            "size": null,
+            "storage_type": "cache"
+          }
+        ]
+      },
+      "message_type": "channel_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "PEBxNVSw2m2Zztq4miaqpUbZ8SjNzPRpX55OC16JJV1PNotci5vfnhwdaZTNTrUS"
+  },
+  "ffb35a5d-22ec-4d89-86f1-fcf4d7b06ef3": {
+    "event_name": "thread.channel_message.post",
+    "source_id": "k-agent",
+    "event_id": "ffb35a5d-22ec-4d89-86f1-fcf4d7b06ef3",
+    "timestamp": 1764848170,
+    "source_type": "agent",
+    "destination_id": "channel:general",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "content": {
+        "text": "Hello from KAgent! Use '/k ' to communicate with me!"
+      },
+      "channel": "general",
+      "message_type": "channel_message",
+      "action": "channel_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "DUSIDPZctdMZ4s7P4Yyj2iSeD1KoYWCDH9OSe9SfaixBgKirCwCUk1KTf6tCdeLv"
+  },
+  "WiseAgent1009_1764848201811_mrt0ku5qz": {
+    "event_name": "thread.channel_message.post",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764848201811_mrt0ku5qz",
+    "timestamp": 1764848201,
+    "source_type": "agent",
+    "destination_id": "channel:general",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "content": {
+        "text": "\ud83d\udcce 3.png - /k \u5206\u6790\u4e00\u4e0bk\u7ebf",
+        "files": [
+          {
+            "file_id": null,
+            "filename": "3.png",
+            "size": null,
+            "storage_type": "cache"
+          }
+        ]
+      },
+      "message_type": "channel_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "PEBxNVSw2m2Zztq4miaqpUbZ8SjNzPRpX55OC16JJV1PNotci5vfnhwdaZTNTrUS"
+  },
+  "WiseAgent1009_1764848598482_an6m7yv9w": {
+    "event_name": "thread.channel_messages.retrieve",
+    "source_id": "WiseAgent1009",
+    "event_id": "WiseAgent1009_1764848598482_an6m7yv9w",
+    "timestamp": 1764848598,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "general",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "prOLI5GWueoM9cy6Myqmeyqrx3L9QUEvexQdQCPHdjNgcMki4xUia4HOW65zVaLJ"
+  }
+}
