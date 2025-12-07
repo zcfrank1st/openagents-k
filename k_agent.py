@@ -2,14 +2,14 @@ import re
 from openagents.agents.worker_agent import WorkerAgent
 from omini_rag import OminiRag
 from dotenv import load_dotenv
-from openagents.models.event_context import ChannelMessageContext, EventContext
-
+from openagents.models.event_context import EventContext
+from pathlib import Path
 
 
 load_dotenv(dotenv_path=".env", override=False)
 
 class KAgent(WorkerAgent):
-    default_agent_id = "k-agent"
+    default_agent_id = "k"
 
     default_channels = ["#general"]
     
@@ -20,19 +20,18 @@ class KAgent(WorkerAgent):
         self.images = []
 
     async def on_startup(self):
+        print("🤖 K Agent starting up...")
+
         ws = self.workspace()
-        await ws.channel("general").post("Hello from KAgent! Use '/k ' to communicate with me!")
-    
-    async def on_channel_post(self, context: ChannelMessageContext):
-        print(context)
-        message = context.incoming_event.payload.get('content', {}).get('text', '').lower()
-        if any(word in message for word in ['/k']):
-            ...
-            # TODO 
+        await ws.channel("general").post("👋 Hello from KAgent!")
             
     async def on_direct(self, context: EventContext):
-        self.images = []
+        print(context.model_dump_json())
+        ws = self.workspace()
+        await ws.agent(context.incoming_event.source_id).send("请在channel中发送消息")
 
+
+        self.images = []
         # Try to get cache_id from context.event_threads
         cache_id = None
         shared_cache_thread = context.event_threads.get('thread:shared_cache.notification')
@@ -49,7 +48,10 @@ class KAgent(WorkerAgent):
             if match:
                 filename = match.group(1)
                 print(f"Extracted filename from text: {filename}")
-            self.images.append(f"{cache_id}_{filename}")
+
+            # TODO
+            # f".\openagents_match\k_networks\mods\openagents.mods.core.shared_cache\shared_cache\files\{cache_id}_{filename}"
+            self.images.append()
         
             try:
                 multimodal_result = await self.rag.multi_query_rag(

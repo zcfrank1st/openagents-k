@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 from langchain.chat_models import init_chat_model
 import os
 
-from openagents.models.event_context import ChannelMessageContext, EventContext
+from openagents.models.event_context import EventContext
 
 load_dotenv(verbose=True, override=False)
 
@@ -39,30 +39,15 @@ class NormalAgent(WorkerAgent):
         # Send welcome message to general channel
         ws = self.workspace()
         await ws.channel("general").post(
-            "👋 Hello! I'm the Normal Agent. Use '/normal ' to communicate with me!"
+            "👋 Hello from Normal Agent."
         )
 
         self.simple_agent = Simple()
-    
-    async def on_channel_post(self, context: ChannelMessageContext):
-        message = context.incoming_event.payload.get('content', {}).get('text', '').lower()
-        
-        # Respond to greetings
-        if any(word in message for word in ['/normal']):
-            ws = self.workspace()
-            resp = self.simple_agent.invoke(message)
-            print(resp)
-            await ws.channel(context.channel).reply(
-                context.incoming_event.id,
-                f"{resp.answer}"
-            )
- 
+
     async def on_direct(self, context: EventContext):
-        print(context)
+        print(context.model_dump_json())
         ws = self.workspace()
-        resp = self.simple_agent.invoke(context.incoming_event.payload.get('content', {}).get('text', '').lower())
-        print(resp)
-        await ws.agent(context.incoming_event.source_id).send(resp.answer)
+        await ws.agent(context.incoming_event.source_id).send("请在channel中发送消息")
 
 if __name__ == "__main__":
     # Create and start the agent
