@@ -1,4 +1,4 @@
-from openagents.agents.worker_agent import WorkerAgent
+from openagents.agents.worker_agent import WorkerAgent, on_event
 from pydantic import BaseModel
 from langchain.agents import create_agent
 from langchain.agents.structured_output import ToolStrategy
@@ -45,9 +45,14 @@ class NormalAgent(WorkerAgent):
         self.simple_agent = Simple()
 
     async def on_direct(self, context: EventContext):
-        print(context.model_dump_json())
         ws = self.workspace()
-        await ws.agent(context.incoming_event.source_id).send("请在channel中发送消息")
+        if context.incoming_event.source_id == "dispatch":
+            message = context.incoming_event.payload.get('content', {}).get('content', {}).get('text', '')
+            resp = self.simple_agent.invoke(message)
+            print(resp)
+            await ws.channel("general").post(resp.answer)
+        else:
+            await ws.agent(context.incoming_event.source_id).send("请在channel中发送消息")
 
 if __name__ == "__main__":
     # Create and start the agent

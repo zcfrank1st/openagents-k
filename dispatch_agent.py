@@ -6,6 +6,8 @@ from dotenv import load_dotenv
 from langchain.chat_models import init_chat_model
 from openagents.models.event_context import EventContext
 import os
+from openagents.models.event import Event
+
 
 STSTEM_MESSAGE="""
 # Role: 金融文本分类专家
@@ -104,37 +106,37 @@ class DispatchAgent(WorkerAgent):
     
     async def on_channel_post(self, context: ChannelMessageContext):
         """Called when someone posts a message to a channel"""
-
-        print(context.model_dump_json())
         
         message = context.incoming_event.payload.get('content', {}).get('text', '')
-        
-        ws = self.workspace()
-        resp = self.dispatch.invoke(message)
-        print(resp)
 
-        # TODO
-        if resp.class_name == "k": # and 有图片上传
-            print("=== K ===")
-            await ws.agent("k").send(context)
+        if "/D" in message:      
+            ws = self.workspace()
+            resp = self.dispatch.invoke(message)
+            print(resp)
 
-            await ws.channel(context.channel).reply(
-                context.incoming_event.id,
-                f"已分发给K Agent"
-            )
-        elif resp.class_name == "normal":
-            print("=== Normal ===")
-            await ws.agent("normal").send(context)
+            print(context.incoming_event.payload.get("content", {}).get("files"))
 
-            await ws.channel(context.channel).reply(
-                context.incoming_event.id,
-                f"已分发给Normal Agent"
-            )
-        else:
-            await ws.channel(context.channel).reply(
-                context.incoming_event.id,
-                f"🤖 not supported dispatch!!!"
-            )
+            if resp.class_name == "k" and context.incoming_event.payload.get("content", {}).get("files"):
+                print("=== K ===")
+                await ws.channel(context.channel).reply(
+                    context.incoming_event.id,
+                    f"已分发给K Agent"
+                )
+
+                await ws.agent("k").send(context.incoming_event.payload)
+            elif resp.class_name == "normal":
+                print("=== Normal ===")
+                await ws.channel(context.channel).reply(
+                    context.incoming_event.id,
+                    f"已分发给Normal Agent"
+                )
+
+                await ws.agent("normal").send(context.incoming_event.payload)
+            else:
+                await ws.channel(context.channel).reply(
+                    context.incoming_event.id,
+                    f"🤖 not supported dispatch!!!"
+                )
 
     async def on_direct(self, context: EventContext):
         ws = self.workspace()
